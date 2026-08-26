@@ -285,7 +285,7 @@ means:
 
 
 
-# 9. Practice Exercise
+# 8. Practice Exercise
 
 Create an API with these three endpoints:
 
@@ -323,7 +323,7 @@ Run the application and test all three endpoints in your browser.
 
 ---
 
-# 14. Key Takeaways
+# 9. Key Takeaways
 
 * API stands for **Application Programming Interface**.
 * An API allows different software applications to communicate.
@@ -338,33 +338,3 @@ Run the application and test all three endpoints in your browser.
 * FastAPI can be used to expose Machine Learning models through APIs.
 
 ---
-
-# 15. What We Learn Next
-
-In the next chapter, we will learn **HTTP methods**.
-
-The most important methods are:
-
-```text
-GET
-POST
-PUT
-DELETE
-```
-
-We will understand why they are different and then use them to build a small patient API.
-
----
-
-## Chapter Progress
-
-```text
-[✓] What is FastAPI?
-[ ] HTTP Methods
-[ ] Path Parameters
-[ ] Query Parameters
-[ ] Request Body
-[ ] Pydantic Models
-[ ] Response Models
-[ ] CRUD
-```

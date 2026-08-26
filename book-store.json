@@ -1,0 +1,66 @@
+{
+  "1": {
+    "id": 1,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "price": 299,
+    "category": "Fiction",
+    "in_stock": true
+  },
+  "2": {
+    "id": 2,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "price": 499,
+    "category": "Self Help",
+    "in_stock": true
+  },
+  "3": {
+    "id": 3,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "price": 699,
+    "category": "Programming",
+    "in_stock": true
+  },
+  "4": {
+    "id": 4,
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "price": 599,
+    "category": "Programming",
+    "in_stock": true
+  },
+  "5": {
+    "id": 5,
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "price": 399,
+    "category": "Finance",
+    "in_stock": false
+  },
+  "6": {
+    "id": 6,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "price": 449,
+    "category": "Productivity",
+    "in_stock": true
+  },
+  "7": {
+    "id": 7,
+    "title": "Design Patterns",
+    "author": "Erich Gamma",
+    "price": 799,
+    "category": "Programming",
+    "in_stock": false
+  },
+  "8": {
+    "id": 8,
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "price": 549,
+    "category": "Finance",
+    "in_stock": true
+  }
+}
